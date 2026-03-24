@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title >PartyPlanner KE</title>
+    <link rel="stylesheet" href="event.css">
+</head>
+<body>
+<h1>PARTYPLANNER KE</h1>
+<p class="dob">Events</p>
+
+<div class="slideshow-container">
+    <div class="mySlides fade">
+        <div class="card">
+            <a href="birthday.html"><img src="birthday1.jpg" alt="Birthday"></a>
+            🎂 Birthday
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="card">
+            <a href="graduation.html"><img src="gradu.jpg" alt="Graduation"></a>🎓 Graduation
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="card">
+            <a href="business.html"><img src="business.jpg" alt="Business Celebrations"></a>🏢 Business Celebrations
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="card">
+            <a href="babyshower.html"><img src="babyshower.jpg" alt="Baby Shower"></a>👶 Baby Shower
+        </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="card">
+            <a href="picnics.html"><img src="piv.jpg" alt="Picnics"></a>🧺 Picnics
+        </div>
+    </div>
+
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+  <span class="dot" onclick="currentSlide(4)"></span> 
+  <span class="dot" onclick="currentSlide(5)"></span> 
+</div>
+
+<div>
+<p class="till">The Best Place To Be And To Plan The Events.<br>
+</p>
+</div>
+<h2 class="happy">About:</h2>
+    <h2 class="kim">Contact Us On :0711950012</h2>               
+    <div class="whatsapp"><a href="https://wa.me/254711950012">Chat On:0711950012</a></div>
+<h3>For More Info:</h3>
+<div class="daudi"><a href="http://tezzyjane73@gmail.com">tezzyjane73@gmail.com</a><br><br><br></div>
+    
+<footer>
+    <p>"Start Planning Your Occasion"</p>
+    <p class="copy">&copy; 2026 Event Services. All Rights Reserved.</p>
+</footer>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+setInterval(() => {
+    plusSlides(1);
+}, 5000);
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
